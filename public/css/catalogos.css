@@ -1,0 +1,493 @@
+
+/* RESET DEL MODULO */
+.catalogos-modulo,
+.catalogos-modulo * {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* VARIABLES */
+.catalogos-modulo {
+    --principal: #1f3f6d;
+    --secundario: #4a8be0;
+    --fondo: #f4f6f9;
+    --texto: #666;
+    --blanco: #ffffff;
+    --verde: #27ae60;
+    --naranja: #f39c12;
+    --rojo: #e74c3c;
+}
+
+/* CONTENIDO PRINCIPAL */
+.catalogos-modulo .contenido {
+    width: 100%;
+    min-height: 100vh;
+    padding: 0;
+    background: transparent;
+}
+
+/* BARRA SUPERIOR */
+.catalogos-modulo .barra-superior {
+    margin-bottom: 15px;
+}
+
+.catalogos-modulo .btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.catalogos-modulo .btn-principal {
+    background: var(--principal);
+    color: var(--blanco);
+}
+
+.catalogos-modulo .btn-principal:hover {
+    background: #16304f;
+}
+
+/* ENCABEZADO */
+.catalogos-modulo .encabezado {
+    background: var(--blanco);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.08);
+    border-left: 5px solid var(--principal);
+    margin-bottom: 25px;
+}
+
+.catalogos-modulo .encabezado h1 {
+    color: var(--principal);
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.catalogos-modulo .encabezado p {
+    color: var(--texto);
+    font-size: 15px;
+}
+
+/* PANEL */
+.catalogos-modulo .panel {
+    background: var(--blanco);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.08);
+}
+
+/* HEADER PANEL */
+.catalogos-modulo .panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 20px;
+}
+
+.catalogos-modulo .panel-header h2 {
+    color: var(--principal);
+    font-size: 20px;
+}
+
+.catalogos-modulo .panel-header p {
+    color: var(--texto);
+    margin-top: 5px;
+}
+
+/* BARRA ACCIONES */
+.catalogos-modulo .barra-acciones {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    flex: 1;
+}
+
+/* BUSCADOR */
+.catalogos-modulo .buscar {
+    width: 520px;
+    min-height: 40px;
+    padding: 10px 14px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+}
+
+.catalogos-modulo .buscar:focus {
+    border-color: var(--secundario);
+}
+
+/* BOTONES BUSCAR Y REFRESCAR */
+.catalogos-modulo .btn-buscar,
+.catalogos-modulo .btn-refrescar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    min-width: 100px;
+    min-height: 40px;
+    padding: 10px 12px;
+    background: var(--principal);
+    color: var(--blanco);
+    border: 1px solid var(--principal);
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.catalogos-modulo .btn-buscar:hover,
+.catalogos-modulo .btn-refrescar:hover {
+    background: var(--secundario);
+    border-color: var(--secundario);
+}
+
+/* GRID PRODUCTOS */
+.catalogos-modulo .catalogo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* TARJETA PRODUCTO */
+.catalogos-modulo .producto-card {
+    background: var(--blanco);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,.08);
+    border-top: 4px solid var(--principal);
+    transition: .3s;
+}
+
+.catalogos-modulo .producto-card:hover {
+    transform: translateY(-5px);
+}
+
+/* IMAGEN DEL PRODUCTO */
+.catalogos-modulo .producto-imagen {
+    height: 190px;
+    background: #f7f9fc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.catalogos-modulo .producto-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 8px;
+}
+
+.catalogos-modulo .sin-foto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    color: #999;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* INFORMACION PRODUCTO */
+.catalogos-modulo .producto-info {
+    padding: 18px;
+}
+
+.catalogos-modulo .producto-codigo {
+    font-size: 12px;
+    color: #888;
+}
+
+.catalogos-modulo .producto-info h3 {
+    margin: 10px 0;
+    color: var(--principal);
+    font-size: 17px;
+}
+
+.catalogos-modulo .producto-info p {
+    color: var(--texto);
+    font-size: 14px;
+}
+
+.catalogos-modulo .producto-descripcion {
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+/* PRESENTACIONES */
+.catalogos-modulo .etiqueta-presentacion {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    color: var(--principal);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.catalogos-modulo .selector-presentacion {
+    width: 100%;
+    min-height: 39px;
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #fff;
+    color: #333;
+    font-size: 14px;
+    outline: none;
+}
+
+.catalogos-modulo .selector-presentacion:focus {
+    border-color: var(--secundario);
+}
+
+/* PRECIO */
+.catalogos-modulo .producto-info .precio-producto {
+    display: block;
+    margin: 14px 0 10px;
+    color: var(--principal);
+    font-size: 20px;
+}
+
+/* DISPONIBILIDAD */
+.catalogos-modulo .disponibilidad {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0 0 12px;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.catalogos-modulo .stock-normal {
+    background: #d4edda;
+    color: #155724;
+}
+
+.catalogos-modulo .stock-bajo {
+    background: #fff0cf;
+    color: #875400;
+}
+
+.catalogos-modulo .agotado {
+    background: #f8d7da;
+    color: #842029;
+}
+
+.catalogos-modulo .icono-disponibilidad {
+    font-size: 14px;
+    font-weight: 800;
+}
+
+/* CANTIDAD */
+.catalogos-modulo .etiqueta-cantidad {
+    display: block;
+    margin: 2px 0 5px;
+    color: #333;
+    font-size: 14px;
+}
+
+.catalogos-modulo .cantidad-producto {
+    width: 90px;
+    padding: 8px;
+    margin: 0 0 10px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.catalogos-modulo .cantidad-producto:disabled {
+    background: #eee;
+    cursor: not-allowed;
+}
+
+/* BOTON AGREGAR VENTA */
+.catalogos-modulo .btn-seleccionar {
+    display: inline-block;
+    background: var(--verde);
+    color: white;
+    padding: 9px 14px;
+    border: 1px solid var(--verde);
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.catalogos-modulo .btn-seleccionar:hover {
+    background: #219150;
+}
+
+.catalogos-modulo .btn-seleccionar:disabled {
+    width: 100%;
+    background: #999;
+    border-color: #999;
+    opacity: .7;
+    cursor: not-allowed;
+}
+/* RESUMEN DE VENTA */
+.catalogos-modulo .resumen-venta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 18px;
+    margin-bottom: 20px;
+    background: #f4f7fb;
+    border: 1px solid #e0e5ec;
+    border-radius: 8px;
+}
+
+.catalogos-modulo .resumen-venta strong {
+    color: var(--principal);
+    font-size: 14px;
+}
+
+.catalogos-modulo .resumen-venta #cantidadCarrito {
+    color: var(--principal);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.catalogos-modulo .detalle-carrito {
+    flex-basis: 100%;
+    padding-top: 10px;
+    border-top: 1px solid #ddd;
+    color: var(--texto);
+    font-size: 14px;
+}
+
+.catalogos-modulo .item-carrito {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+/* BOTON VACIAR SELECCION */
+.catalogos-modulo .btn-vaciar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 175px;
+    padding: 9px 18px;
+    background: var(--principal);
+    color: var(--blanco);
+    border: 1px solid var(--principal);
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.catalogos-modulo .btn-vaciar:hover {
+    background: var(--secundario);
+    border-color: var(--secundario);
+}
+
+/* BOTON QUITAR */
+.catalogos-modulo .btn-quitar {
+    background-color: #fdecec;
+    color: #b94040;
+    border: 1px solid #f5c6c6;
+    border-radius: 5px;
+    padding: 4px 9px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color .2s ease;
+}
+
+.catalogos-modulo .btn-quitar:hover {
+    background-color: #f8d7da;
+    color: #922b35;
+}
+
+/* SIN RESULTADOS */
+.catalogos-modulo .sin-resultados {
+    text-align: center;
+    padding: 25px;
+    color: var(--texto);
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 1100px) {
+    .catalogos-modulo .catalogo-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media(max-width: 850px) {
+    .catalogos-modulo .catalogo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .catalogos-modulo .panel-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .catalogos-modulo .barra-acciones {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .catalogos-modulo .buscar {
+        flex: 1;
+        width: auto;
+    }
+}
+
+@media(max-width: 600px) {
+
+    .catalogos-modulo .catalogo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .catalogos-modulo .panel-header,
+    .catalogos-modulo .barra-acciones {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    .catalogos-modulo .buscar {
+        width: 100%;
+    }
+
+    .catalogos-modulo .btn-buscar,
+    .catalogos-modulo .btn-refrescar {
+        width: 100%;
+        min-width: 100%;
+    }
+    .catalogos-modulo .resumen-venta {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .catalogos-modulo .resumen-venta .btn-seleccionar,
+    .catalogos-modulo .resumen-venta .btn-vaciar {
+        width: 100%;
+    }
+
+    .catalogos-modulo .item-carrito {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
