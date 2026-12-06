@@ -1,66 +1,79 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Proyecto ADSO – Sistema de ventas y facturación
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+## Descripción
 
-## About Laravel
+Aplicativo web desarrollado como proyecto formativo del programa de Análisis y Desarrollo de Software (ADSO). Su propósito es facilitar la consulta de productos, el registro de ventas directas y la generación y consulta de facturas.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+El sistema permite organizar la información de los productos y registrar las operaciones de venta mediante una interfaz web conectada a una base de datos MySQL.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Tecnologías utilizadas
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- **Backend:** PHP y Laravel 12.
+- **Frontend:** HTML, CSS, JavaScript y Blade.
+- **Base de datos:** MySQL.
+- **Servidor de desarrollo:** XAMPP o un entorno compatible con Laravel.
+- **Gestión de dependencias:** Composer.
 
-## Learning Laravel
+## Funcionalidades principales
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### 1. Inicio
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+Página principal para acceder a las funcionalidades del aplicativo.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 2. Catálogo de productos
 
-## Laravel Sponsors
+- Consulta de productos disponibles.
+- Visualización de imágenes, descripciones y precios.
+- Búsqueda y filtros por categoría y presentación.
+- Selección de productos y cantidades para una venta.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### 3. Facturación de venta directa
 
-### Premium Partners
+- Registro de información del cliente.
+- Selección del método de pago.
+- Cálculo de subtotales e IVA del 19 %.
+- Registro de la factura y sus productos asociados.
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+### 4. Consulta de facturas
 
-## Contributing
+- Visualización del listado de facturas registradas.
+- Consulta de los datos de cada factura.
+- Visualización de productos, cantidades, valores e impuestos.
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## Estructura y funcionamiento
 
-## Code of Conduct
+El proyecto utiliza la arquitectura MVC de Laravel para organizar sus componentes:
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+- **Rutas:** definen las direcciones y operaciones disponibles.
+- **Controladores:** procesan las solicitudes y gestionan la información.
+- **Vistas:** presentan las interfaces mediante plantillas Blade.
+- **Base de datos:** almacena la información de productos, clientes, facturas y detalles de facturación.
 
-## Security Vulnerabilities
+Las consultas a la base de datos se realizan mediante Laravel Query Builder.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## Base de datos
 
-## License
+El proyecto utiliza MySQL y dispone de un archivo SQL para la creación y carga de la base de datos.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+- **Archivo:** `database/proyecto_adso.sql`
+- **Nombre de la base de datos:** `proyecto_adso`
+
+## Requisitos
+
+- PHP 8.2 o superior.
+- Composer.
+- MySQL.
+- Laravel 12.
+- Node.js y npm, si se requiere compilar los recursos del frontend.
+
+## Documentación de instalación
+
+Para conocer el procedimiento de instalación, configuración de la base de datos y ejecución del aplicativo, consultar el archivo [README_ENTREGA.md](README_ENTREGA.md).
+
+## Seguridad
+
+El archivo `.env` contiene información de configuración y credenciales del entorno local. No debe compartirse ni publicarse en el repositorio.
+
+---
+
+**Proyecto formativo – Análisis y Desarrollo de Software (ADSO).**
